@@ -1,0 +1,14 @@
+{
+  "name": "checklist-makubex-testes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "nucleo": "node --test nucleo.test.mjs regras.test.mjs",
+    "simulador": "node simulador.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^26.3.0"
+  }
+}

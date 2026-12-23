@@ -1,0 +1,18 @@
+# Imagem de referência do Jorge: só pra consulta, nunca vai pro GitHub
+referencias/
+
+# Pacotes baixados e versões compiladas (refeitas a cada publicação)
+node_modules/
+app/dist-*/
+
+# Endereços da ponte e da planilha (entram só no app compilado)
+app/ponte-url.txt
+app/planilha-url.txt
+
+# Lixo do sistema
+Thumbs.db
+desktop.ini
+*.log
+
+# Pastas de envio pro GitHub (cada uma é um repositório separado)
+publicar/
