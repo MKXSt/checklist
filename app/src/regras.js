@@ -3,6 +3,7 @@
 export const CATEGORIAS = [
   { id: 'cameras', nome: 'Câmeras', icone: 'Camera' },
   { id: 'lentes', nome: 'Lentes', icone: 'Aperture' },
+  { id: 'drone', nome: 'Drone', icone: 'Drone' },
   { id: 'audio', nome: 'Áudio', icone: 'Mic' },
   { id: 'luz', nome: 'Luz', icone: 'Lightbulb' },
   { id: 'suportes', nome: 'Suportes e tripés', icone: 'Focus' },

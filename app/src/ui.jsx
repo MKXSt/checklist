@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks'
 import QRCode from 'qrcode'
 import {
-  Aperture, BatteryCharging, Box, Cable, Camera, Check, ChevronLeft, ChevronsRight, Focus, Info, Lightbulb,
+  Aperture, BatteryCharging, Box, Cable, Camera, Check, ChevronLeft, ChevronsRight, Drone, Focus, Info, Lightbulb,
   MemoryStick, Mic, Minus, Plus, TriangleAlert, Utensils, Wrench, X
 } from 'lucide-preact'
 import { estado, fotoDe, limparAviso, qtdNaFila, useLoja } from './loja.js'
@@ -86,7 +86,7 @@ export const urlConvite = (codigo) => urlApp() + '#/convite/' + codigo
 
 /* ---------- ícones das categorias ---------- */
 
-const ICONES_CATEGORIA = { Camera, Aperture, Mic, Lightbulb, Focus, BatteryCharging, MemoryStick, Cable, Utensils, Wrench, Box }
+const ICONES_CATEGORIA = { Camera, Aperture, Drone, Mic, Lightbulb, Focus, BatteryCharging, MemoryStick, Cable, Utensils, Wrench, Box }
 
 export function IconeCategoria({ categoria, size = 22 }) {
   const c = CATEGORIA_POR_ID[categoria] || CATEGORIA_POR_ID.outros
